@@ -1,0 +1,3 @@
+.DS_Store
+# Skill demo videos — large binaries; keep locally, do not push to Git
+.agents/skills/**/*.mp4
